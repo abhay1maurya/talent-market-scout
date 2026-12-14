@@ -1,0 +1,1 @@
+"""Structured market report generation."""

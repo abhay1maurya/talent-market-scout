@@ -1,0 +1,275 @@
+{
+  "executive_summary": "The search retrieved 15 postings and removed 0 duplicates, leaving 15 unique listings, including 2 direct and 4 adjacent matches. Salary was disclosed in 0 of 6 analyzed postings; 0 had valid amounts and 0 had comparable currency and pay-period data, so salary statistics are unavailable. No configured taxonomy skill was identified in 2 direct postings.",
+  "market_overview": {
+    "retrieved_postings": 15,
+    "unique_postings": 15,
+    "duplicate_postings": 0,
+    "duplicate_job_id_count": 0,
+    "duplicate_fingerprint_count": 0,
+    "relevant_postings": 6,
+    "direct_postings": 2,
+    "adjacent_postings": 4,
+    "excluded_postings": 9,
+    "unclassified_postings": 0,
+    "deduplication_methodology": "Repeated non-empty job IDs are removed first. Remaining records are compared by normalized title, company, and location; the first record is retained. Fingerprint matching can merge distinct vacancies with identical title, company, and location.",
+    "direct_percentage": 33.33,
+    "adjacent_percentage": 66.67
+  },
+  "salary_analysis": {
+    "currency": null,
+    "pay_period": null,
+    "total_postings": 6,
+    "disclosed_salary_count": 0,
+    "undisclosed_salary_count": 6,
+    "valid_salary_amount_count": 0,
+    "median": null,
+    "p25": null,
+    "p75": null,
+    "salary_disclosure_percentage": 0.0,
+    "usable_salary_count": 0,
+    "excluded_salary_count": 0,
+    "limitations": [
+      "6 posting(s) did not disclose salary.",
+      "No postings disclosed salary values."
+    ]
+  },
+  "skills_analysis": {
+    "total_postings_analyzed": 6,
+    "direct_posting_count": 2,
+    "adjacent_posting_count": 4,
+    "direct": {
+      "total_postings_analyzed": 2,
+      "denominator": 2,
+      "skills": [],
+      "top_skills_by_category": {
+        "Programming Languages": [],
+        "Data Analysis & Visualization": [],
+        "Machine Learning": [],
+        "Generative AI & LLMs": [],
+        "Cloud Platforms": [],
+        "Databases": [],
+        "Data Engineering": [],
+        "Frameworks & Tools": [],
+        "Soft Skills": []
+      }
+    },
+    "adjacent": {
+      "total_postings_analyzed": 4,
+      "denominator": 4,
+      "skills": [
+        {
+          "skill_name": "Problem Solving",
+          "skill_category": "Soft Skills",
+          "posting_count": 1,
+          "frequency_percentage": 25.0,
+          "evidence_count": 1
+        }
+      ],
+      "top_skills_by_category": {
+        "Programming Languages": [],
+        "Data Analysis & Visualization": [],
+        "Machine Learning": [],
+        "Generative AI & LLMs": [],
+        "Cloud Platforms": [],
+        "Databases": [],
+        "Data Engineering": [],
+        "Frameworks & Tools": [],
+        "Soft Skills": [
+          {
+            "skill_name": "Problem Solving",
+            "skill_category": "Soft Skills",
+            "posting_count": 1,
+            "frequency_percentage": 25.0,
+            "evidence_count": 1
+          }
+        ]
+      }
+    },
+    "overall": {
+      "total_postings_analyzed": 6,
+      "denominator": 6,
+      "skills": [
+        {
+          "skill_name": "Problem Solving",
+          "skill_category": "Soft Skills",
+          "posting_count": 1,
+          "frequency_percentage": 16.67,
+          "evidence_count": 1
+        }
+      ],
+      "top_skills_by_category": {
+        "Programming Languages": [],
+        "Data Analysis & Visualization": [],
+        "Machine Learning": [],
+        "Generative AI & LLMs": [],
+        "Cloud Platforms": [],
+        "Databases": [],
+        "Data Engineering": [],
+        "Frameworks & Tools": [],
+        "Soft Skills": [
+          {
+            "skill_name": "Problem Solving",
+            "skill_category": "Soft Skills",
+            "posting_count": 1,
+            "frequency_percentage": 16.67,
+            "evidence_count": 1
+          }
+        ]
+      }
+    },
+    "limitations": [
+      "Extraction is limited to aliases in the configured taxonomy; unmatched skills may still be present in postings.",
+      "Frequencies describe postings in the supplied sample and do not establish market-wide demand."
+    ],
+    "methodology": "Search posting titles and descriptions using case-insensitive aliases bounded by non-word characters. Each canonical skill is counted at most once per posting, even when multiple aliases or mentions match. Percentages use the posting count of the matching direct, adjacent, or combined sample as the denominator."
+  },
+  "insights": [
+    {
+      "description": "The retrieved relevant sample contains 2 direct and 4 adjacent postings.",
+      "evidence_count": 6,
+      "confidence": "Medium",
+      "supporting_evidence": [
+        {
+          "source": "market_analysis.counts",
+          "metric": "Direct and adjacent posting counts",
+          "value": "2 direct; 4 adjacent",
+          "evidence_count": 6
+        }
+      ]
+    }
+  ],
+  "recommendations": {
+    "recommended_job_titles": [
+      {
+        "recommendation": "Data Analyst",
+        "reason": "This title appeared in 2 observed direct posting(s); use it as a market-observed title variant.",
+        "evidence_count": 2,
+        "supporting_evidence": [
+          {
+            "source": "run_context.direct_job_postings",
+            "metric": "Observed direct posting title count",
+            "value": "Data Analyst",
+            "evidence_count": 2
+          }
+        ]
+      }
+    ],
+    "salary_positioning": null,
+    "skills_to_prioritize": []
+  },
+  "hiring_outlook": {
+    "status": "Competitive",
+    "reason": "The supplied data describes job postings but not candidate supply or hiring outcomes, so it cannot establish a market-wide hiring condition. Under the documented residual rule, Competitive is provisional with Low confidence when neither Favourable nor Hard to fill is supported.",
+    "confidence": "Low",
+    "provisional": true,
+    "supporting_evidence": [
+      {
+        "source": "market_analysis.counts",
+        "metric": "Retrieved relevant posting sample size",
+        "value": 6,
+        "evidence_count": 6
+      }
+    ]
+  },
+  "run_notes": {
+    "original_request": "Find Data Analyst postings in Bengaluru, India. Seniority: Any. Work mode: Any. Salary currency preference: INR. Additional details: Focus on recent job postings.",
+    "clarification_questions": [],
+    "clarification_answers": {},
+    "search_attempts": 3,
+    "search_runs": [
+      {
+        "attempt": 1,
+        "role_searched": "Data Analyst",
+        "location_searched": "Bengaluru, India",
+        "api_total_matches": 194,
+        "retrieved_count": 5,
+        "new_unique_count": 5,
+        "duplicate_count": 0,
+        "duplicate_job_id_count": 0,
+        "duplicate_fingerprint_count": 0,
+        "retrieved_job_ids": [
+          "6003160571",
+          "6002736586",
+          "6002221089",
+          "6002220974",
+          "6002218969"
+        ],
+        "new_unique_job_ids": [
+          "6003160571",
+          "6002736586",
+          "6002221089",
+          "6002220974",
+          "6002218969"
+        ],
+        "error": null
+      },
+      {
+        "attempt": 2,
+        "role_searched": "Business Intelligence Analyst",
+        "location_searched": "Bengaluru, India",
+        "api_total_matches": 16,
+        "retrieved_count": 5,
+        "new_unique_count": 5,
+        "duplicate_count": 0,
+        "duplicate_job_id_count": 0,
+        "duplicate_fingerprint_count": 0,
+        "retrieved_job_ids": [
+          "5994791904",
+          "5994074692",
+          "5993036576",
+          "5992088766",
+          "5990725171"
+        ],
+        "new_unique_job_ids": [
+          "5994791904",
+          "5994074692",
+          "5993036576",
+          "5992088766",
+          "5990725171"
+        ],
+        "error": null
+      },
+      {
+        "attempt": 3,
+        "role_searched": "Reporting Analyst",
+        "location_searched": "Bengaluru, India",
+        "api_total_matches": 80,
+        "retrieved_count": 5,
+        "new_unique_count": 5,
+        "duplicate_count": 0,
+        "duplicate_job_id_count": 0,
+        "duplicate_fingerprint_count": 0,
+        "retrieved_job_ids": [
+          "6003160585",
+          "6002732249",
+          "6002098996",
+          "6002068603",
+          "6001451866"
+        ],
+        "new_unique_job_ids": [
+          "6003160585",
+          "6002732249",
+          "6002098996",
+          "6002068603",
+          "6001451866"
+        ],
+        "error": null
+      }
+    ],
+    "postings_retrieved": 15,
+    "postings_analyzed": 6,
+    "assumptions": [
+      "Supplied direct and adjacent classifications are treated as authoritative.",
+      "Confidence labels reflect evidence counts only: High for 10 or more postings, Medium for 3 to 9, and Low for 1 to 2.",
+      "Posting counts do not measure candidate supply or hiring outcomes; the required outlook enum therefore uses a provisional, low-confidence Competitive fallback rather than inferring a market-wide condition."
+    ],
+    "limitations": [
+      "6 posting(s) did not disclose salary.",
+      "No postings disclosed salary values.",
+      "Extraction is limited to aliases in the configured taxonomy; unmatched skills may still be present in postings.",
+      "Frequencies describe postings in the supplied sample and do not establish market-wide demand.",
+      "The required hiring-outlook enum has no insufficient-evidence option; Competitive is a provisional placeholder, not a market-wide conclusion."
+    ],
+    "errors": []
+  }
+}

@@ -1,0 +1,340 @@
+{
+  "executive_summary": "The search retrieved 5 postings and removed 1 duplicates, leaving 4 unique listings, including 4 direct and 0 adjacent matches. Salary was disclosed in 0 of 4 analyzed postings; 0 had valid amounts and 0 had comparable currency and pay-period data, so salary statistics are unavailable. The most frequent recognized direct-sample skills were C++, Collaboration, each found in 1 of 4 postings.",
+  "market_overview": {
+    "retrieved_postings": 5,
+    "unique_postings": 4,
+    "duplicate_postings": 1,
+    "duplicate_job_id_count": 0,
+    "duplicate_fingerprint_count": 1,
+    "relevant_postings": 4,
+    "direct_postings": 4,
+    "adjacent_postings": 0,
+    "excluded_postings": 0,
+    "unclassified_postings": 0,
+    "deduplication_methodology": "Repeated non-empty job IDs are removed first. Remaining records are compared by normalized title, company, and location; the first record is retained. Fingerprint matching can merge distinct vacancies with identical title, company, and location.",
+    "direct_percentage": 100.0,
+    "adjacent_percentage": 0.0
+  },
+  "salary_analysis": {
+    "currency": null,
+    "pay_period": null,
+    "total_postings": 4,
+    "disclosed_salary_count": 0,
+    "undisclosed_salary_count": 4,
+    "valid_salary_amount_count": 0,
+    "median": null,
+    "p25": null,
+    "p75": null,
+    "salary_disclosure_percentage": 0.0,
+    "usable_salary_count": 0,
+    "excluded_salary_count": 0,
+    "limitations": [
+      "4 posting(s) did not disclose salary.",
+      "No postings disclosed salary values."
+    ]
+  },
+  "skills_analysis": {
+    "total_postings_analyzed": 4,
+    "direct_posting_count": 4,
+    "adjacent_posting_count": 0,
+    "direct": {
+      "total_postings_analyzed": 4,
+      "denominator": 4,
+      "skills": [
+        {
+          "skill_name": "C++",
+          "skill_category": "Programming Languages",
+          "posting_count": 1,
+          "frequency_percentage": 25.0,
+          "evidence_count": 1
+        },
+        {
+          "skill_name": "Collaboration",
+          "skill_category": "Soft Skills",
+          "posting_count": 1,
+          "frequency_percentage": 25.0,
+          "evidence_count": 1
+        }
+      ],
+      "top_skills_by_category": {
+        "Programming Languages": [
+          {
+            "skill_name": "C++",
+            "skill_category": "Programming Languages",
+            "posting_count": 1,
+            "frequency_percentage": 25.0,
+            "evidence_count": 1
+          }
+        ],
+        "Data Analysis & Visualization": [],
+        "Machine Learning": [],
+        "Generative AI & LLMs": [],
+        "Cloud Platforms": [],
+        "Databases": [],
+        "Data Engineering": [],
+        "Frameworks & Tools": [],
+        "Soft Skills": [
+          {
+            "skill_name": "Collaboration",
+            "skill_category": "Soft Skills",
+            "posting_count": 1,
+            "frequency_percentage": 25.0,
+            "evidence_count": 1
+          }
+        ]
+      }
+    },
+    "adjacent": {
+      "total_postings_analyzed": 0,
+      "denominator": 0,
+      "skills": [],
+      "top_skills_by_category": {
+        "Programming Languages": [],
+        "Data Analysis & Visualization": [],
+        "Machine Learning": [],
+        "Generative AI & LLMs": [],
+        "Cloud Platforms": [],
+        "Databases": [],
+        "Data Engineering": [],
+        "Frameworks & Tools": [],
+        "Soft Skills": []
+      }
+    },
+    "overall": {
+      "total_postings_analyzed": 4,
+      "denominator": 4,
+      "skills": [
+        {
+          "skill_name": "C++",
+          "skill_category": "Programming Languages",
+          "posting_count": 1,
+          "frequency_percentage": 25.0,
+          "evidence_count": 1
+        },
+        {
+          "skill_name": "Collaboration",
+          "skill_category": "Soft Skills",
+          "posting_count": 1,
+          "frequency_percentage": 25.0,
+          "evidence_count": 1
+        }
+      ],
+      "top_skills_by_category": {
+        "Programming Languages": [
+          {
+            "skill_name": "C++",
+            "skill_category": "Programming Languages",
+            "posting_count": 1,
+            "frequency_percentage": 25.0,
+            "evidence_count": 1
+          }
+        ],
+        "Data Analysis & Visualization": [],
+        "Machine Learning": [],
+        "Generative AI & LLMs": [],
+        "Cloud Platforms": [],
+        "Databases": [],
+        "Data Engineering": [],
+        "Frameworks & Tools": [],
+        "Soft Skills": [
+          {
+            "skill_name": "Collaboration",
+            "skill_category": "Soft Skills",
+            "posting_count": 1,
+            "frequency_percentage": 25.0,
+            "evidence_count": 1
+          }
+        ]
+      }
+    },
+    "limitations": [
+      "Extraction is limited to aliases in the configured taxonomy; unmatched skills may still be present in postings.",
+      "Frequencies describe postings in the supplied sample and do not establish market-wide demand."
+    ],
+    "methodology": "Search posting titles and descriptions using case-insensitive aliases bounded by non-word characters. Each canonical skill is counted at most once per posting, even when multiple aliases or mentions match. Percentages use the posting count of the matching direct, adjacent, or combined sample as the denominator."
+  },
+  "insights": [
+    {
+      "description": "The retrieved relevant sample contains 4 direct and 0 adjacent postings.",
+      "evidence_count": 4,
+      "confidence": "Medium",
+      "supporting_evidence": [
+        {
+          "source": "market_analysis.counts",
+          "metric": "Direct and adjacent posting counts",
+          "value": "4 direct; 0 adjacent",
+          "evidence_count": 4
+        }
+      ]
+    },
+    {
+      "description": "C++ appeared in 1 of 4 direct postings.",
+      "evidence_count": 1,
+      "confidence": "Low",
+      "supporting_evidence": [
+        {
+          "source": "skills_analysis.direct",
+          "metric": "C++ posting frequency",
+          "value": "1 of 4 (25.00%)",
+          "evidence_count": 1
+        }
+      ]
+    },
+    {
+      "description": "Collaboration appeared in 1 of 4 direct postings.",
+      "evidence_count": 1,
+      "confidence": "Low",
+      "supporting_evidence": [
+        {
+          "source": "skills_analysis.direct",
+          "metric": "Collaboration posting frequency",
+          "value": "1 of 4 (25.00%)",
+          "evidence_count": 1
+        }
+      ]
+    }
+  ],
+  "recommendations": {
+    "recommended_job_titles": [
+      {
+        "recommendation": "Engineer I / Senior Technician I, Electromechanics / Mechanical Design",
+        "reason": "This title appeared in 1 observed direct posting(s); use it as a market-observed title variant.",
+        "evidence_count": 1,
+        "supporting_evidence": [
+          {
+            "source": "run_context.direct_job_postings",
+            "metric": "Observed direct posting title count",
+            "value": "Engineer I / Senior Technician I, Electromechanics / Mechanical Design",
+            "evidence_count": 1
+          }
+        ]
+      },
+      {
+        "recommendation": "remote Support Engineer",
+        "reason": "This title appeared in 1 observed direct posting(s); use it as a market-observed title variant.",
+        "evidence_count": 1,
+        "supporting_evidence": [
+          {
+            "source": "run_context.direct_job_postings",
+            "metric": "Observed direct posting title count",
+            "value": "remote Support Engineer",
+            "evidence_count": 1
+          }
+        ]
+      },
+      {
+        "recommendation": "Senior Engineer I Embedded Software Design",
+        "reason": "This title appeared in 1 observed direct posting(s); use it as a market-observed title variant.",
+        "evidence_count": 1,
+        "supporting_evidence": [
+          {
+            "source": "run_context.direct_job_postings",
+            "metric": "Observed direct posting title count",
+            "value": "Senior Engineer I Embedded Software Design",
+            "evidence_count": 1
+          }
+        ]
+      }
+    ],
+    "salary_positioning": null,
+    "skills_to_prioritize": [
+      {
+        "recommendation": "C++",
+        "reason": "Observed in 1 of 4 direct postings (25.00%). This is sample frequency, not a verified qualification requirement.",
+        "evidence_count": 1,
+        "supporting_evidence": [
+          {
+            "source": "skills_analysis.direct",
+            "metric": "C++ posting frequency",
+            "value": "1 of 4 (25.00%)",
+            "evidence_count": 1
+          }
+        ]
+      },
+      {
+        "recommendation": "Collaboration",
+        "reason": "Observed in 1 of 4 direct postings (25.00%). This is sample frequency, not a verified qualification requirement.",
+        "evidence_count": 1,
+        "supporting_evidence": [
+          {
+            "source": "skills_analysis.direct",
+            "metric": "Collaboration posting frequency",
+            "value": "1 of 4 (25.00%)",
+            "evidence_count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "hiring_outlook": {
+    "status": "Competitive",
+    "reason": "The supplied data describes job postings but not candidate supply or hiring outcomes, so it cannot establish a market-wide hiring condition. Under the documented residual rule, Competitive is provisional with Low confidence when neither Favourable nor Hard to fill is supported.",
+    "confidence": "Low",
+    "provisional": true,
+    "supporting_evidence": [
+      {
+        "source": "market_analysis.counts",
+        "metric": "Retrieved relevant posting sample size",
+        "value": 4,
+        "evidence_count": 4
+      }
+    ]
+  },
+  "run_notes": {
+    "original_request": "Find Engineer postings in Bengaluru, India. Seniority: Any. Work mode: Any. Salary currency preference: INR. Additional details: Focus on recent job postings.",
+    "clarification_questions": [
+      "What type of Engineer are you hiring? For example, Software Engineer, Civil Engineer or Mechanical Engineer."
+    ],
+    "clarification_answers": {
+      "role": "Software Engineer",
+      "location": "Bengaluru, India",
+      "seniority": "Any",
+      "work_mode": "Any",
+      "currency": "INR",
+      "additional_details": "Focus on recent job postings."
+    },
+    "search_attempts": 1,
+    "search_runs": [
+      {
+        "attempt": 1,
+        "role_searched": "Software Engineer",
+        "location_searched": "Bengaluru, India",
+        "api_total_matches": 2447,
+        "retrieved_count": 5,
+        "new_unique_count": 4,
+        "duplicate_count": 1,
+        "duplicate_job_id_count": 0,
+        "duplicate_fingerprint_count": 1,
+        "retrieved_job_ids": [
+          "6003162580",
+          "6003162447",
+          "6003162397",
+          "6003162451",
+          "6003162367"
+        ],
+        "new_unique_job_ids": [
+          "6003162580",
+          "6003162447",
+          "6003162451",
+          "6003162367"
+        ],
+        "error": null
+      }
+    ],
+    "postings_retrieved": 5,
+    "postings_analyzed": 4,
+    "assumptions": [
+      "Supplied direct and adjacent classifications are treated as authoritative.",
+      "Confidence labels reflect evidence counts only: High for 10 or more postings, Medium for 3 to 9, and Low for 1 to 2.",
+      "Posting counts do not measure candidate supply or hiring outcomes; the required outlook enum therefore uses a provisional, low-confidence Competitive fallback rather than inferring a market-wide condition."
+    ],
+    "limitations": [
+      "4 posting(s) did not disclose salary.",
+      "No postings disclosed salary values.",
+      "Extraction is limited to aliases in the configured taxonomy; unmatched skills may still be present in postings.",
+      "Frequencies describe postings in the supplied sample and do not establish market-wide demand.",
+      "The required hiring-outlook enum has no insufficient-evidence option; Competitive is a provisional placeholder, not a market-wide conclusion."
+    ],
+    "errors": []
+  }
+}
