@@ -118,4 +118,4 @@ Running automated tests does not mean these live sample runs have been executed.
 - The fingerprint fallback may merge distinct vacancies with identical normalized title, company, and location.
 - Requirements are not pinned to exact dependency versions.
 
-Demo Video drive link: https://drive.google.com/drive/folders/1c_gR8yxwVlGDg9ByOPHP9FpBMRZQm-DT?usp=sharing
+Demo Video drive link: https://drive.google.com/file/d/1jeE38ThjmpbCbJc52fl5x28TeTHXCuvm/view?usp=sharing
